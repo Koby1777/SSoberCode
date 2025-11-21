@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+MetaTrader5
+pandas
+numpy
+pydantic
+websockets
+python-dotenv
+sentry-sdk
